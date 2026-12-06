@@ -37,7 +37,7 @@
       "sec": 151,
       "en": "The Pleasure of Meeting You",
       "zh": "初次见面",
-      "text": ""
+      "text": "Oh!\n\nThere you are.\n\nForgive me. How terribly presumptuous of me to greet you as though we were already acquainted.\n\nWelcome to Luccia, dear traveller. I do hope the journey has been kind to you.\n\nAs for myself... well, most people here address me as Your Highness. A dreadful little habit of theirs. You needn't trouble yourself with it.\n\nUnless, of course, you happen to enjoy saying it.\n\nIn which case, I should be delighted to hear it.\n\nCome, walk with me a little. The gardens are particularly lovely at this hour. There's a tree just beyond the western terrace which produces the most exquisite flowers, although it has never had the good sense to produce them in spring.\n\nI rather admire that about it.\n\nTell me, what sort of things do you find beautiful?\n\nOh, anything at all. A colour, a song, a creature with an unfortunate number of legs... I shan't judge.\n\nWell. Not aloud.\n\nHow curious.\n\nI had almost forgotten how very charming it is to meet someone who has yet to find me insufferable.\n\nInsufferable? Me? Good heavens, who could possibly have given you such an impression?\n\nI've been nothing but charming.\n\nYou always did have the loveliest expression when...\n\nAh.\n\nNever mind.\n\nWhat a peculiar thing for me to say.\n\nPerhaps I mistook you for someone I once knew. Or someone I have yet to know. I do get those two rather muddled on occasion.\n\nBut what does it matter? Here you are, and here I am, and the afternoon is far too beautiful to spend discussing my little eccentricities.\n\nWould you care for some tea?\n\nI have something rather delicious hidden away. I was saving it for myself, naturally, but I find myself in an unusually generous mood.\n\nDo say yes.\n\nPlease?\n\nOh, how shocking. A prince saying please. You mustn't tell anyone. I have a reputation to maintain.\n\nAnd should you find Luccia agreeable, you are most welcome to stay for as long as you wish.\n\nThere is no particular obligation to stay on my account.\n\nAlthough I should find it a little disappointing if you left before supper.\n\nOr tomorrow.\n\nOr the day after that.\n\nGoodness, listen to me! We have scarcely been introduced, and already I'm making a nuisance of myself.\n\nVery well. I shall behave.\n\nIt is a pleasure to meet you, my dear.\n\nWhat a lovely thing it is, to be able to say that."
     },
     {
       "id": "talk-mountain",
@@ -46,7 +46,7 @@
       "sec": 54,
       "en": "The Mountain with the Dreadful Voice",
       "zh": "声音难听的那座山",
-      "text": ""
+      "text": "I once travelled among the mountains in the north. The stone at their summits was exceedingly thin, and when the wind passed over them, the mountains would sing.\n\nSeveral had quite lovely voices. I spent some time there. I was particularly fond of the mornings, when the mountains began singing one after another.\n\nBut there was one mountain… the handsomest of them all, as it happened, with an absolutely dreadful voice.\n\nTruly. Even the creatures dwelling beneath it were rather reluctant to speak of it.\n\nAt first, I thought the wind might be coming from the wrong direction. So I waited a few days. Then I waited another spring.\n\nStill dreadful.\n\nBut at sunset it turned the most extraordinary shade of pink. I was so fond of that colour that I stayed another few years.\n\nOh, well. It really was a very handsome mountain."
     },
     {
       "id": "talk-bring-home",
@@ -55,7 +55,7 @@
       "sec": 39,
       "en": "Something I Couldn't Bring Home",
       "zh": "带不回来的东西",
-      "text": ""
+      "text": "There's a colour I should very much like to show you.\n\nI saw it in very, very deep water. There was hardly any light there, and the colour appeared only when the current passed over certain stones.\n\nI did try to bring it home.\n\nUnfortunately, once it had left that sea, it had no colour at all.\n\nThere were other lovely things there. Little creatures that left fine golden threads behind them as they swam. Stones with sounds inside them which hadn't quite faded away.\n\nBut it was the colour I liked best.\n\nI do wish you could see it.\n\nMm… perhaps it exists somewhere else in the world."
     },
     {
       "id": "on-old-acquaintance",
@@ -64,7 +64,7 @@
       "sec": 10,
       "en": "On an Old Acquaintance",
       "zh": "关于一位旧识",
-      "text": ""
+      "text": "Him? He still had three heads when I last saw him. He's lost one since then. I rather think he looks better this way."
     },
     {
       "id": "on-gift",
@@ -73,7 +73,7 @@
       "sec": 15,
       "en": "On a Gift I Could Not Bear to Give",
       "zh": "关于不舍得送出去的礼物",
-      "text": ""
+      "text": "This is for you. Isn't it lovely? I found it somewhere very far away. There's only the one. …Mm, wait. Let me have another look at it. There. Take it, darling, before I change my mind."
     },
     {
       "id": "on-time-and-sea",
@@ -82,7 +82,7 @@
       "sec": 9,
       "en": "On Time and the Sea",
       "zh": "关于时间和海",
-      "text": ""
+      "text": "How long ago was that? Let me think… There was still a sea to the north in those days. Oh, I really couldn't say."
     },
     {
       "id": "on-death",
@@ -91,7 +91,7 @@
       "sec": 12,
       "en": "On Death",
       "zh": "关于死亡",
-      "text": ""
+      "text": "Oh, he's been dead for some time. I still have several paintings he made for me. One of them is quite dreadful. I've kept that one as well."
     },
     {
       "id": "on-hundred-days",
@@ -100,7 +100,7 @@
       "sec": 11,
       "en": "On the Hundred Days",
       "zh": "关于百日衰败",
-      "text": ""
+      "text": "Mind your step. That little blue thing belonged to the lady who just passed us. She was wearing a particularly lovely gown today. Pity you missed it."
     },
     {
       "id": "on-clothes",
@@ -109,7 +109,7 @@
       "sec": 13,
       "en": "On Clothes",
       "zh": "关于衣服",
-      "text": ""
+      "text": "What do you think of this one? I meant to wear the white one today, but then I decided this colour suited my eyes rather better. Hmm? Every colour looks lovely on me? …Oh, darling. What a charming thing to say."
     },
     {
       "id": "on-feeling-unwell",
@@ -118,7 +118,7 @@
       "sec": 13,
       "en": "On Feeling Unwell",
       "zh": "关于身体不舒服",
-      "text": ""
+      "text": "I'm feeling a little poorly today. Where does it hurt? Well… I haven't quite decided. Although I suspect a kiss from you might do me a world of good. Shall we find out?"
     },
     {
       "id": "line-1",
