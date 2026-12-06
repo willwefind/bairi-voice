@@ -1,31 +1,172 @@
 {
-  "title": { "zh": "殿下的闲谈", "en": "His Highness, Upon Various Matters" },
+  "title": {
+    "zh": "殿下的闲谈",
+    "en": "His Highness, Upon Various Matters"
+  },
   "intro": {
     "zh": "它不是百科全书，也不是有声世界书。而是殿下按照自己的喜好讲述的故事。有些是亲身见闻，有些是别人讲给他的，有些或许记错了。他可以讲到一半突然想起别的事情，也可以对故事里的某个生命发表十分主观的评价。",
     "en": "Not an encyclopaedia, and not a worldbook read aloud: these are stories His Highness tells as it pleases him. Some he saw for himself, some were told to him, and some he may well remember wrong. He may break off halfway because something else has occurred to him, or offer a thoroughly personal opinion of someone in the tale."
   },
   "groups": [
-    { "k": "greet", "zh": "初次见面", "en": "A First Meeting" },
-    { "k": "talk", "zh": "闲谈", "en": "Upon Various Matters" },
-    { "k": "about", "zh": "关于……", "en": "On…" },
-    { "k": "line", "zh": "一句话", "en": "In a Word" }
+    {
+      "k": "greet",
+      "zh": "初次见面",
+      "en": "A First Meeting"
+    },
+    {
+      "k": "talk",
+      "zh": "闲谈",
+      "en": "Upon Various Matters"
+    },
+    {
+      "k": "about",
+      "zh": "关于……",
+      "en": "On…"
+    },
+    {
+      "k": "line",
+      "zh": "一句话",
+      "en": "In a Word"
+    }
   ],
   "items": [
-    { "id": "meeting", "g": "greet", "file": "meeting.mp3", "sec": 151, "en": "The Pleasure of Meeting You", "zh": "初次见面", "text": { "en": "", "zh": "" } },
-    { "id": "talk-mountain", "g": "talk", "file": "talk-mountain.mp3", "sec": 54, "en": "The Mountain with the Dreadful Voice", "zh": "声音难听的那座山", "text": { "en": "", "zh": "" } },
-    { "id": "talk-bring-home", "g": "talk", "file": "talk-bring-home.mp3", "sec": 39, "en": "Something I Couldn't Bring Home", "zh": "带不回来的东西", "text": { "en": "", "zh": "" } },
-    { "id": "on-old-acquaintance", "g": "about", "file": "on-old-acquaintance.mp3", "sec": 10, "en": "On an Old Acquaintance", "zh": "关于一位旧识", "text": { "en": "", "zh": "" } },
-    { "id": "on-gift", "g": "about", "file": "on-gift.mp3", "sec": 15, "en": "On a Gift I Could Not Bear to Give", "zh": "关于不舍得送出去的礼物", "text": { "en": "", "zh": "" } },
-    { "id": "on-time-and-sea", "g": "about", "file": "on-time-and-sea.mp3", "sec": 9, "en": "On Time and the Sea", "zh": "关于时间和海", "text": { "en": "", "zh": "" } },
-    { "id": "on-death", "g": "about", "file": "on-death.mp3", "sec": 12, "en": "On Death", "zh": "关于死亡", "text": { "en": "", "zh": "" } },
-    { "id": "on-hundred-days", "g": "about", "file": "on-hundred-days.mp3", "sec": 11, "en": "On the Hundred Days", "zh": "关于百日衰败", "text": { "en": "", "zh": "" } },
-    { "id": "on-clothes", "g": "about", "file": "on-clothes.mp3", "sec": 13, "en": "On Clothes", "zh": "关于衣服", "text": { "en": "", "zh": "" } },
-    { "id": "on-feeling-unwell", "g": "about", "file": "on-feeling-unwell.mp3", "sec": 13, "en": "On Feeling Unwell", "zh": "关于身体不舒服", "text": { "en": "", "zh": "" } },
-    { "id": "line-1", "g": "line", "file": "line-1.mp3", "sec": 6, "en": "A Line · I", "zh": "一句话 · 一", "text": { "en": "", "zh": "" } },
-    { "id": "line-2", "g": "line", "file": "line-2.mp3", "sec": 4, "en": "A Line · II", "zh": "一句话 · 二", "text": { "en": "", "zh": "" } },
-    { "id": "line-3", "g": "line", "file": "line-3.mp3", "sec": 5, "en": "A Line · III", "zh": "一句话 · 三", "text": { "en": "", "zh": "" } },
-    { "id": "line-4", "g": "line", "file": "line-4.mp3", "sec": 6, "en": "A Line · IV", "zh": "一句话 · 四", "text": { "en": "", "zh": "" } },
-    { "id": "line-5", "g": "line", "file": "line-5.mp3", "sec": 5, "en": "A Line · V", "zh": "一句话 · 五", "text": { "en": "", "zh": "" } },
-    { "id": "line-6", "g": "line", "file": "line-6.mp3", "sec": 5, "en": "A Line · VI", "zh": "一句话 · 六", "text": { "en": "", "zh": "" } }
+    {
+      "id": "meeting",
+      "g": "greet",
+      "file": "meeting.mp3",
+      "sec": 151,
+      "en": "The Pleasure of Meeting You",
+      "zh": "初次见面",
+      "text": ""
+    },
+    {
+      "id": "talk-mountain",
+      "g": "talk",
+      "file": "talk-mountain.mp3",
+      "sec": 54,
+      "en": "The Mountain with the Dreadful Voice",
+      "zh": "声音难听的那座山",
+      "text": ""
+    },
+    {
+      "id": "talk-bring-home",
+      "g": "talk",
+      "file": "talk-bring-home.mp3",
+      "sec": 39,
+      "en": "Something I Couldn't Bring Home",
+      "zh": "带不回来的东西",
+      "text": ""
+    },
+    {
+      "id": "on-old-acquaintance",
+      "g": "about",
+      "file": "on-old-acquaintance.mp3",
+      "sec": 10,
+      "en": "On an Old Acquaintance",
+      "zh": "关于一位旧识",
+      "text": ""
+    },
+    {
+      "id": "on-gift",
+      "g": "about",
+      "file": "on-gift.mp3",
+      "sec": 15,
+      "en": "On a Gift I Could Not Bear to Give",
+      "zh": "关于不舍得送出去的礼物",
+      "text": ""
+    },
+    {
+      "id": "on-time-and-sea",
+      "g": "about",
+      "file": "on-time-and-sea.mp3",
+      "sec": 9,
+      "en": "On Time and the Sea",
+      "zh": "关于时间和海",
+      "text": ""
+    },
+    {
+      "id": "on-death",
+      "g": "about",
+      "file": "on-death.mp3",
+      "sec": 12,
+      "en": "On Death",
+      "zh": "关于死亡",
+      "text": ""
+    },
+    {
+      "id": "on-hundred-days",
+      "g": "about",
+      "file": "on-hundred-days.mp3",
+      "sec": 11,
+      "en": "On the Hundred Days",
+      "zh": "关于百日衰败",
+      "text": ""
+    },
+    {
+      "id": "on-clothes",
+      "g": "about",
+      "file": "on-clothes.mp3",
+      "sec": 13,
+      "en": "On Clothes",
+      "zh": "关于衣服",
+      "text": ""
+    },
+    {
+      "id": "on-feeling-unwell",
+      "g": "about",
+      "file": "on-feeling-unwell.mp3",
+      "sec": 13,
+      "en": "On Feeling Unwell",
+      "zh": "关于身体不舒服",
+      "text": ""
+    },
+    {
+      "id": "line-1",
+      "g": "line",
+      "file": "line-1.mp3",
+      "sec": 6,
+      "en": "A Line · I",
+      "zh": "一句话 · 一"
+    },
+    {
+      "id": "line-2",
+      "g": "line",
+      "file": "line-2.mp3",
+      "sec": 4,
+      "en": "A Line · II",
+      "zh": "一句话 · 二"
+    },
+    {
+      "id": "line-3",
+      "g": "line",
+      "file": "line-3.mp3",
+      "sec": 5,
+      "en": "A Line · III",
+      "zh": "一句话 · 三"
+    },
+    {
+      "id": "line-4",
+      "g": "line",
+      "file": "line-4.mp3",
+      "sec": 6,
+      "en": "A Line · IV",
+      "zh": "一句话 · 四"
+    },
+    {
+      "id": "line-5",
+      "g": "line",
+      "file": "line-5.mp3",
+      "sec": 5,
+      "en": "A Line · V",
+      "zh": "一句话 · 五"
+    },
+    {
+      "id": "line-6",
+      "g": "line",
+      "file": "line-6.mp3",
+      "sec": 5,
+      "en": "A Line · VI",
+      "zh": "一句话 · 六"
+    }
   ]
 }
