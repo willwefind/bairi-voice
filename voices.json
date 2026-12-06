@@ -14,6 +14,11 @@
       "en": "A First Meeting"
     },
     {
+      "k": "opening",
+      "zh": "有声开场",
+      "en": "Read Aloud"
+    },
+    {
       "k": "talk",
       "zh": "闲谈",
       "en": "Upon Various Matters"
@@ -38,6 +43,86 @@
       "en": "The Pleasure of Meeting You",
       "zh": "初次见面",
       "text": "Oh!\n\nThere you are.\n\nForgive me. How terribly presumptuous of me to greet you as though we were already acquainted.\n\nWelcome to Luccia, dear traveller. I do hope the journey has been kind to you.\n\nAs for myself... well, most people here address me as Your Highness. A dreadful little habit of theirs. You needn't trouble yourself with it.\n\nUnless, of course, you happen to enjoy saying it.\n\nIn which case, I should be delighted to hear it.\n\nCome, walk with me a little. The gardens are particularly lovely at this hour. There's a tree just beyond the western terrace which produces the most exquisite flowers, although it has never had the good sense to produce them in spring.\n\nI rather admire that about it.\n\nTell me, what sort of things do you find beautiful?\n\nOh, anything at all. A colour, a song, a creature with an unfortunate number of legs... I shan't judge.\n\nWell. Not aloud.\n\nHow curious.\n\nI had almost forgotten how very charming it is to meet someone who has yet to find me insufferable.\n\nInsufferable? Me? Good heavens, who could possibly have given you such an impression?\n\nI've been nothing but charming.\n\nYou always did have the loveliest expression when...\n\nAh.\n\nNever mind.\n\nWhat a peculiar thing for me to say.\n\nPerhaps I mistook you for someone I once knew. Or someone I have yet to know. I do get those two rather muddled on occasion.\n\nBut what does it matter? Here you are, and here I am, and the afternoon is far too beautiful to spend discussing my little eccentricities.\n\nWould you care for some tea?\n\nI have something rather delicious hidden away. I was saving it for myself, naturally, but I find myself in an unusually generous mood.\n\nDo say yes.\n\nPlease?\n\nOh, how shocking. A prince saying please. You mustn't tell anyone. I have a reputation to maintain.\n\nAnd should you find Luccia agreeable, you are most welcome to stay for as long as you wish.\n\nThere is no particular obligation to stay on my account.\n\nAlthough I should find it a little disappointing if you left before supper.\n\nOr tomorrow.\n\nOr the day after that.\n\nGoodness, listen to me! We have scarcely been introduced, and already I'm making a nuisance of myself.\n\nVery well. I shall behave.\n\nIt is a pleasure to meet you, my dear.\n\nWhat a lovely thing it is, to be able to say that."
+    },
+    {
+      "id": "opening-19",
+      "g": "opening",
+      "slot": "19",
+      "sec": 518,
+      "en": "My Dear, the World Is Beautiful",
+      "zh": "亲爱的，世界很好看",
+      "parts": [
+        {
+          "file": "opening-19/01.mp3",
+          "sec": 48,
+          "en": "The Sea of Gold",
+          "zh": "金色的海",
+          "text": "My dear, the world is beautiful.\n\nThere is a sea of gold. It has nothing to do with the rising or setting of the sun; the sea itself is gold. Seen from a considerable height at noon, it contains a multitude of fine white lines, which are the ridges of mountains beneath the water. Descend a little, and the gold grows paler, while the white of the mountains becomes more distinct. Between the mountains lies a very deep blue, extending to the furthest reaches of the water.\n\nIt is particularly lovely there when it snows.\n\nThe snow is blue. When it falls into the golden sea, there is a third colour, lasting only for the little while before the snow dissolves.\n\nA pity. That colour does not seem to occur anywhere else."
+        },
+        {
+          "file": "opening-19/02.mp3",
+          "sec": 64,
+          "en": "The Mountains of the North",
+          "zh": "北方的群山",
+          "text": "Oh, and there is more.\n\nIn the far north there was once a fire which burnt for a great many years. It travelled along the exposed beds of stone, and at night the outlines of the mountains were red. Certain stones became transparent in the fire. When at last they cooled, the shapes of the flames remained within them. A vast forest of silver-white trees grew there afterwards, and rain descended through its branches upon the transparent stones below.\n\nOn an overcast day, the whole forest, from its roots to its finest twigs, was silver.\n\nIt was rather less lovely in the sunshine.\n\nThere is another curious place in the north. The upper portions of several mountains are gone, though the lower portions continue to grow upwards. The stone at their summits is so thin that it makes a sound when the wind passes over it. Each mountain has a sound of its own. One of them is particularly disagreeable.\n\nQuite dreadful, in fact.\n\nUnfortunately, it is an exceptionally handsome mountain."
+        },
+        {
+          "file": "opening-19/03.mp3",
+          "sec": 57,
+          "en": "The Old Bridge",
+          "zh": "古桥与未完成的画",
+          "text": "A little snow lies upon the old bridge of Luccia today.\n\nWhen there was considerably less stone in the bridge, it was possible to speak across the river. Purple-flowering trees grew upon the western mountainside in those days. Their blossoms fell into the water and turned the river purple. One spring the river rose unusually high, carrying the flowers a great distance, past the place where the lower town stands and through the orchards of the southern bank.\n\nPresently there were three arches to the bridge.\n\nA certain painter was exceedingly fond of it. He painted the bridge in the morning, the bridge in the rain, the bridge above the swollen river, and the bridge full of people. The finest of his surviving paintings was unfinished. At its lower right was a little patch of pale green where another tree ought to have been.\n\nIt was a lovely green.\n\nHad he painted the tree, it would probably have been rather less lovely."
+        },
+        {
+          "file": "opening-19/04.mp3",
+          "sec": 33,
+          "en": "The Winter River",
+          "zh": "给你看冬日的河水",
+          "text": "My dear, look at the river in winter.\n\nEven the sound of the snow falling upon it is softer.\n\nThe water beneath the old bridge is very clear today. Several dark stones are visible from a considerable distance, one of them bearing a fine growth of red moss. The winter grasses are darker where they enter the water. Sunlight comes between the mountains, and there is a very leisurely movement of light upon the riverbed.\n\nA little later, the light will have gone elsewhere.\n\nBut there will be more tomorrow."
+        },
+        {
+          "file": "opening-19/05.mp3",
+          "sec": 55,
+          "en": "The White Flower",
+          "zh": "再也看不到的白花",
+          "text": "Some things will not be here tomorrow.\n\nIn a particularly warm sea there once grew a kind of white flower. Half its petals lay beneath the water and half above. When the moon rose, the upper petals slowly gathered themselves together, while those beneath the water opened.\n\nSeen from below, it was a very lovely disc of white.\n\nThe sea grew shallow. Land rose at its centre, the waters withdrew, and the last of those white flowers remained in bloom for a long while in a little depth of water. All its petals were exposed to the air. It never again opened as fully as it had done before.\n\nVery tall grasses grow there now.\n\nDeep among them lies a little lake. In summer, something of a pale violet gathers upon its surface.\n\nThat, too, is lovely.\n\nBut the white flower cannot be shown to you."
+        },
+        {
+          "file": "opening-19/06.mp3",
+          "sec": 46,
+          "en": "Things Difficult to Bring Home",
+          "zh": "难以带回的东西",
+          "text": "Some things are exceedingly difficult to bring home.\n\nRain falling upon a black plain.\n\nAn echo between two mountains.\n\nA colour from the depths of the sea which ceases to exist when removed from the water.\n\nAnd an immense piece of ice. Within the ice there is a former sky, and at a considerable depth, a little gold. The further one goes, the paler the gold becomes, until there remains only the finest of lines. It is necessary to wait until every other light has gone before that line can properly be seen.\n\nA great deal of time was spent there.\n\nIt would have been lovely to bring that little line of gold back with all the darkness surrounding it.\n\nThe gold alone would not have been nearly so beautiful."
+        },
+        {
+          "file": "opening-19/07.mp3",
+          "sec": 47,
+          "en": "The White Forest",
+          "zh": "白色的森林",
+          "text": "A very long time ago there was a country in which the wind blew throughout the year.\n\nIt was a warm wind. It entered through a gap in the mountains and passed over a forest of considerable extent. A soft white down grew upon the undersides of the leaves, and at the coming of the wind the entire forest slowly turned white.\n\nSuch an expanse of white.\n\nWhen the wind had travelled onwards, the valleys were the first to become green again, then the slopes, and finally the trees at the greater heights.\n\nIt took the forest a long while to become entirely green.\n\nA wind is passing above the palace today. It has lifted a little narrow leaf from the winter garden and turned it over, showing the paler colour beneath.\n\nThat is lovely, too."
+        },
+        {
+          "file": "opening-19/08.mp3",
+          "sec": 62,
+          "en": "The Luminous Forest",
+          "zh": "死去而发光的树林",
+          "text": "My dear, the world is beautiful.\n\nEven among the things which are perhaps not beautiful, there is a great deal worth looking at.\n\nA chamber abandoned for several hundred years, where the paintings have fallen from the walls, leaving a little red which no longer belongs to anything formerly painted beside it. Dry channels in the salt country. An immense hollow collapsing within a mountain. And very far away, a forest which has died and continues to give forth light.\n\nThe light of that forest is violet.\n\nFrom a distance, it looks rather like a flourishing city.\n\nNearer, it becomes apparent that there is nothing living there. The violet comes through the long fractures in the trunks and extends to the very tips of the branches. Several trees have fallen, and their light now lies close to the ground, tracing fine lines upon the dark earth.\n\nThe forest has been alight for upwards of seventy years.\n\nIt may remain so for a little while longer.\n\nIf you are fond of violet, there is a great deal to be said for lingering there."
+        },
+        {
+          "file": "opening-19/09.mp3",
+          "sec": 55,
+          "en": "So Much Yet to Tell",
+          "zh": "还没有说完的世界",
+          "text": "So much has been told, and there is still so much to tell.\n\nThe rain upon the sea, the wind beneath the mountains, the sun in the places of extreme cold.\n\nSomewhere whose name is gone, the stones become green at the first rain of spring. There are long, narrow pools upon the green stone, and each contains a little sky of its own. As the clouds pass overhead, all those little skies change colour.\n\nThey are not at their loveliest when the rain is over.\n\nThey are loveliest when the sun has come out and the rain is falling still.\n\nThere is another sea, a great deal further away. The tide is going out, disclosing an expanse of stone upon which the sun has never shone before. At its centre is a very deep, circular opening, from which several exceedingly faint sounds are coming.\n\nWhat is down there?\n\nNot known yet, my dear.\n\nAnother time, perhaps."
+        },
+        {
+          "file": "opening-19/10.mp3",
+          "sec": 51,
+          "en": "My Dear",
+          "zh": "亲爱的",
+          "text": "There is a ball in Luccia today.\n\nThe palace windows are already lit. From beyond the garden comes a piece of music which has yet to be played in its entirety. Some people in the town are choosing what to wear to the ball; others are preparing to go to sleep. In a little window upon the southern bank stands the last jar of preserves made that year. There is a little mist upon the glass, and the lamplight passing through it is of a very agreeable yellow.\n\nThat little yellow is lovely as well.\n\nThe benches upon which the snow fell are still unoccupied. Before very long it will be dark, and the winter stars will begin to appear above the western mountains.\n\nTonight will have its own lovely things.\n\nAnd tomorrow, of course, will have tomorrow's.\n\nMy dear.\n\nMy dear.\n\nThere is so much yet to show you."
+        }
+      ]
     },
     {
       "id": "talk-mountain",
